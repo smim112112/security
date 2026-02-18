@@ -1,0 +1,148 @@
+.header{
+    background-color: rgb(152, 149, 149);
+    /* margin: 20px 70px;
+    padding: 20px 10px; */
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 10px 5px;
+}
+.ulist{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    list-style: none;
+    align-items: center;
+}
+.banner{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-right: 30px;
+    margin-bottom: 0px;
+}
+.left{
+    margin: 150px 100px;
+    padding: 50px 40px;
+    text-align: start;
+}
+.right{
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    margin-right: 100px;
+}
+.bannerp{
+    color: #FB9D5C;
+}
+.bannerh{
+    color: white;
+    font-style: italic;
+}
+.btn{
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #FB9D5C;
+    border: none;
+    text-align: center;
+}
+.image{
+    display: flex;
+    justify-content: space-around;
+    margin: 50px 100px;
+    align-items: center;
+}
+.service{
+    margin: 30px 100px;
+    padding: 30px 50px;
+}
+.servicecontainer{
+    text-align: center;
+    margin: 10px 30px;
+    padding: 5px 225px;
+}
+.card1{
+    
+    align-items: center;
+    margin: 30px 20px;
+    padding: 30px 15px;
+    text-align: center;
+    border: 1px solid gray;
+    border-radius: 12px;
+}
+.cardimg{
+    align-items: center;
+    text-align: center;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+}
+.hire{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 100px;
+    gap: 100px;
+    padding: 10px 30px;
+}
+.hire-btn{
+    background-color: rgb(176, 176, 221);
+}
+.color{
+    color: #FB9D5C;
+}
+.phn{
+    display: flex;
+    gap:15px;
+    align-items: center;
+}
+.hire-content{
+    margin: 20px 5px;
+    padding: 20px 5px;
+}
+.footer{
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 30px;
+    gap: 50px;
+}
+.gray{
+    color: gray;
+}
+.white{
+    color:white;
+}
+.div1{
+    text-align: center;
+}
+.imghead{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.input{
+    padding: 12px;
+}
+.email{
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+}
+.div2{
+    padding: 20px 5px;
+    text-align: center;
+}
+.last{
+ width: 50%;
+}
+.address{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
